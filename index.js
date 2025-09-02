@@ -5,10 +5,10 @@ const http= require("http");
     if(url==="/"){
       res.end("welcome to here")
     }
-   c
+   
     else if(url==="/home"){
-      res.end("welcome to home")
-    }ab
+      res.end("welcome to our home page")
+    }
     else if(url==="/home/about"){
       res.end("welcome to  about and this was my third page")
     }
